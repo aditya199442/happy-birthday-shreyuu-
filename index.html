@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday Shreya 🎉</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="intro-overlay" class="overlay">
+    <div class="countdown-large" id="intro-count">5</div>
+    <div class="help">Hold on... Surprise is loading</div>
+  </div>
+
+  <div class="card hidden" id="main-card" aria-hidden="true">
+    <header>
+      <h1>Happy Birthday, Shreya! 🎂</h1>
+      <p class="subtitle">From your best friend — with all my love ❤️</p>
+    </header>
+
+    <section class="carousel" id="carousel">
+      <button class="nav left" id="prevBtn">&larr;</button>
+      <div class="slides" id="slides">
+        <div class="slide">
+          <img src="photo1.jpg" alt="Shreya photo 1" class="photo" />
+          <div class="overlay-text">Happy Birthday<br>Shreya 🎉</div>
+        </div>
+        <div class="slide">
+          <img src="photo2.jpg" alt="Shreya photo 2" class="photo" />
+          <div class="overlay-text">Happy Birthday<br>Shreya 🎉</div>
+        </div>
+      </div>
+      <button class="nav right" id="nextBtn">&rarr;</button>
+    </section>
+
+    <section class="message">
+      <div id="typing" class="typing"></div>
+    </section>
+
+    <section class="music">
+      <h3>Birthday Song</h3>
+      <!-- Autoplay attempt audio (fallback). Replace song.mp3 with an actual mp3 if you host it.
+           We also keep the Spotify embed below as a fallback player. -->
+      <audio id="bg-audio" preload="auto" src="song.mp3"></audio>
+      <div id="playerControls">
+        <button id="playBtn" class="btn">Play Song</button>
+        <button id="pauseBtn" class="btn" style="display:none">Pause</button>
+      </div>
+      <div class="spotify-embed">
+        <iframe id="spotifyFrame" src="https://open.spotify.com/embed/track/4qwCVto4sxJ9Wz8OiDteZ8" width="100%" height="80" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+      </div>
+    </section>
+
+    <footer>
+      <div class="countdown">
+        <strong id="cd-days">--</strong> days
+      </div>
+      <div class="actions">
+        <a class="btn" id="share-btn">Share this surprise</a>
+      </div>
+    </footer>
+  </div>
+
+<script src="script_v2.js"></script>
+</body>
+</html>
